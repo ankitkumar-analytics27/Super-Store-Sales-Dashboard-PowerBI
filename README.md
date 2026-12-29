@@ -71,6 +71,9 @@ It helps identify business trends and supports
 data-driven decision-making.
 
 ## 👨‍💻 Author
+
 **Ankit Kumar**
 
-GitHub: https://github.com/ankitkumar-analytics27
+**GitHub Username:** ankitkumar-analytics27
+
+**GitHub Profile:** [Ankit Kumar](https://github.com/ankitkumar-analytics27)
